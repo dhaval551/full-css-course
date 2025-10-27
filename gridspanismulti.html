@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css grid</title>
+  <style>
+    .container
+    {
+        display: grid;
+
+  grid-template-columns:500px 400px  100px;
+  grid-template-columns: 150px 300px 100px;
+  /* grid-column-gap: 3px;
+  grid-row-gap: 10px; */
+  grid-gap: 20px;
+
+    }
+    .item
+    {
+        background-color: chartreuse;
+        border: 3px solid red;
+        padding: 23px;
+    }
+
+    .item:first-child
+    {
+        /* grid-column-start: 1;
+        grid-column-end: 3;
+        grid-row-start: 1;
+        grid-row-end: 3;
+         */
+         /* grid-column:  1 / span 3; */
+         /* grid-row: 1 / span 3; */
+    }
+
+  </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">box-1</div>
+        <div class="item">box-2</div>
+        <div class="item">box-3</div>
+        <div class="item">box-4</div>
+        <div class="item">box-5</div>
+        <div class="item">box-6</div>
+        <div class="item">box-7</div>
+        <div class="item">box-8</div>
+        <div class="item">box-4</div>
+        <div class="item">box-5</div>
+        <div class="item">box-6</div>
+        <div class="item">box-7</div>
+        <div class="item">box-8</div>
+    </div>
+</body>
+</html>

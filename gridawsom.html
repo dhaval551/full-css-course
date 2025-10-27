@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+  
+     .container
+     {
+
+     display: grid;
+     grid-gap: 8px; 
+     grid-template-areas: 
+     'navbar navbar  navbar navbar'
+     'section section section section'
+     
+     'aside aside footer footer ';    
+
+     }
+
+.item
+{
+    background-color: yellow;
+    border: 2px solid black;
+}
+
+#navbar
+{
+    grid-area: navbar;
+}
+#section
+{
+    grid-area: section;
+}
+#aside
+{
+    grid-area: aside;
+}
+#footer
+{
+    grid-area: footer;
+}
+</style>
+</head>
+<body>
+
+    <div class="container">
+        <div id="navbar" class="item">HOME ABOUT CONTACT US</div>
+        <div id="section" class="item">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Obcaecati recusandae provident voluptatem. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Doloremque repellendus deleniti amet dolores distinctio? Maiores quia nesciunt illo esse tempora commodi, quas recusandae aliquid ut quidem pariatur harum suscipit magnam? Exercitationem commodi ullam vero hic repudiandae officia repellendus dolore dignissimos?</div>
+        <div id="aside" class="item">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil iste ut illo repellendus nesciunt tempora? Enim repudiandae alias, iste, aspernatur provident fuga quis sunt asperiores commodi ipsam sapiente? Facere laudantium similique quod natus magni. Rerum repellat necessitatibus exercitationem, nobis dolor ab, voluptatibus ipsum ipsam perferendis reprehenderit corrupti molestias, cum omnis.</div>
+        <div id="footer"class="item">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequuntur earum quisquam quas.</div>
+    </div>
+</body>
+</html>

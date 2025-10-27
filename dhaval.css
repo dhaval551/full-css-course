@@ -1,0 +1,35 @@
+h1
+{
+    color: red;
+}
+body
+{
+    background-color: aqua;
+}
+p{
+    border: 2px solid black;
+            color: red;
+            height: 150px;
+            width: 400px;
+            background-color: blueviolet;
+            color: black;
+}
+
+.container
+{
+    display: flex;
+    margin-top: 130px;
+    margin-left: 550px;
+}
+.container2
+{
+    display: flex;
+    margin-top: 150px;
+    margin-left: 500px;
+}
+
+img
+{
+    height: 150px;
+    width: 150px;
+}

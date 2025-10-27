@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>after and befor</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+         
+          
+            color: white;
+
+        }
+
+        header::before{
+
+            background:url('https://unsplash.com/blog/content/images/2022/01/UnsplashForGood-Banner-1.gif') no-repeat center center/cover;
+           content: "";
+           position: absolute;
+           top: 0;
+           left: 0;
+           width: 100%;
+           height: 100%;
+           z-index: -1;
+           opacity: 0.5;
+
+        }
+        section {
+            /* padding: ; */
+            height: 334px;
+            justify-content: center;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin: 3px 230px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* section::before{
+                        
+                content: "this is my content";
+                 }         */
+        h1 {
+            font-size: 4rem;
+        }
+
+        .navigation {
+            font-size: 20px;
+            display: flex;
+
+        }
+
+        li {
+            list-style: none;
+            padding: 23px 24px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <ul class="navigation">
+                <li class="item">home</li>
+                <li class="item">about</li>
+                <li class="item">servic</li>
+                <li class="item">contect us </li>
+            </ul>
+
+        </nav>
+    </header>
+        <section>
+            <h1>welcom to my coding</h1>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus nobis corrupti cum beatae a dolores
+            impedit, eum quidem fugiat dicta necessitatibus. Eveniet
+        </section>
+    <hr>
+</body>
+
+</html>
